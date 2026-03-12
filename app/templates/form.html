@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block title %}Динамическая форма{% endblock %}
+
+{% block content %}
+<h2>Добавить данные</h2>
+<form id="dynamic-form">
+    <div id="inputs-container">
+        <input type="text" name="name_0" placeholder="Name 0" required>
+    </div>
+    <button type="button" id="add-input">+ Добавить поле</button>
+    <button type="submit">Отправить</button>
+</form>
+<div id="status"></div>
+
+<script src="{{ url_for('static', filename='js/dynamic_form.js') }}"></script>
+{% endblock %}

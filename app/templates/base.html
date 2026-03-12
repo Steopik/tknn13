@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Flask JSONB Form{% endblock %}</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('main.form') }}">Форма</a> | 
+        <a href="{{ url_for('main.results') }}">Результаты</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
